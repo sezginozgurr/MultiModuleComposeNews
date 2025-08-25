@@ -41,6 +41,8 @@ test_mockito_kotlin = "6.0.0"
 test_kotlinx_coroutines = "1.10.2"
 test_mockk = "1.14.5"
 test_turbine = "1.2.1"
+appcompat = "1.7.1"
+material = "1.12.0"
 
 [libraries]
 androidx-lifecycle-viewmodel = { module = "androidx.lifecycle:lifecycle-viewmodel", version.ref = "lifecycleViewmodel" }
@@ -100,6 +102,8 @@ test-mockito-kotlin = { group = "org.mockito.kotlin", name = "mockito-kotlin", v
 test-kotlinx-coroutines = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "test_kotlinx_coroutines" }
 test-mockk = { group = "io.mockk", name = "mockk", version.ref = "test_mockk" }
 test-turbine = { group = "app.cash.turbine", name = "turbine", version.ref = "test_turbine" }
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
 
 [bundles]
 network = ["network-retrofit", "network-gson-converter", "network-okhttp", "google-gson"]

@@ -21,4 +21,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "MultiModuleCompose"
 include(":app")
- 
