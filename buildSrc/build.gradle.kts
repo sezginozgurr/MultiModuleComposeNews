@@ -4,6 +4,9 @@ plugins {
 
 repositories {
     mavenCentral()
+    gradlePluginPortal()
+    google()
+
 }
 
 dependencies {

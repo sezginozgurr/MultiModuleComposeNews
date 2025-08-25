@@ -62,15 +62,18 @@ dependencies {
     debugImplementation(libs.androidx.ui.tooling)
     implementation(libs.accompanist.permissions)
     debugImplementation(libs.leakcanary.android)
-    //detektPlugins(libs.bundles.detekt)
     implementation(libs.androidx.navigation3.runtime)
     implementation(libs.androidx.navigation3.ui)
+
+    implementation(projects.contract)
+    implementation(projects.core)
+    implementation(projects.core.di)
 
     //Dagger - Hilt
     implementation(libs.hilt.android)
     implementation(libs.androidx.hilt.navigation.compose)
     ksp(libs.hilt.android.compiler)
-    ksp(libs.androidx.hilt.compiler)
+
 }
 
 fun DependencyHandler.includeFeatureModules(basePath: String, modules: List<String>) {

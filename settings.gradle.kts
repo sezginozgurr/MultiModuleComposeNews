@@ -20,4 +20,8 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "MultiModuleCompose"
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 include(":app")
+include(":contract")
+include(":core")
+include(":core:di")
